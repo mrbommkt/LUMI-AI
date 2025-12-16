@@ -1,0 +1,5 @@
+{
+  "name": "LUMI AI",
+  "description": "An empathetic AI companion featuring a premium dark-mode interface, persistent chat history via Supabase, and the Gemini 2.5 Flash model for natural, supportive conversations.",
+  "requestFramePermissions": []
+}
